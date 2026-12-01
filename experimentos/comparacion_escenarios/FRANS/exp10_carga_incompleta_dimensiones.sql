@@ -1,11 +1,9 @@
--- =====================================================================
 -- EXP-10: Carga incompleta de dimensiones (Integrante 5 - BI)
 -- Objetivo: mostrar que el ETL puede cuadrar ventas e importes y aun asi
 -- dejar dim_cliente incompleta, y que la conciliacion de dimensiones
 -- (error 50009) lo detecta.
 -- No modifica dbo.sp_carga_etl: usa una copia, dbo.sp_carga_etl_exp10.
 -- Ejecutar todo el script en SSMS (F5); los pasos van del 0 al 6.
--- =====================================================================
 
 -- PASO 0: clientes de prueba SIN ventas en el OLTP (se borran en el PASO 6)
 USE dbVentasLibreria;
