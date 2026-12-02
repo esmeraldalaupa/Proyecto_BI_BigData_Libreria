@@ -1,6 +1,6 @@
 # EXP-BI-02 | Evaluación del ETL ante datos nulos e inválidos
 
-**Solución:** BI · **Responsable:** integrante 2 · **Componente evaluado:** ETL en SQL Server.
+**Solución:** BI · **Componente evaluado:** ETL en SQL Server.
 
 ## 1. Objetivo
 
