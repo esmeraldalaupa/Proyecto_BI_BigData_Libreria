@@ -1,6 +1,6 @@
 # EXP-BI-04 | Alteración de fórmulas de transformación del ETL
 
-**Solución:** BI · **Responsable:** integrante 4 · **Componente evaluado:** transformación y conciliación monetaria en SQL Server.
+**Solución:** BI· **Componente evaluado:** transformación y conciliación monetaria en SQL Server.
 
 ## 1. Objetivo
 
