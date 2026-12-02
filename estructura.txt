@@ -1,0 +1,46 @@
+Proyecto_BI_BigData_Libreria/
+├── Arquitectura/                      (2 archivos)
+│   ├── arquitectura.jpg
+│   └── figura 5.png
+├── aportes/                           (1)  aportes github.jpg
+├── bi/                                (17)
+│   ├── powerbi/                       (8)
+│   │   ├── Dashboards/                (5 imágenes de dashboards)
+│   │   ├── Ejecucion ETL.jpeg
+│   │   ├── PBI_Datamart_Ventas.pbix
+│   │   └── Registro_Log.jpeg
+│   ├── python/                        (2)
+│   │   ├── automatizar_etl.py
+│   │   └── probar_conexion.py
+│   └── sql/                           (7)
+│       ├── Dataset procesado/         (2)
+│       ├── OLTP/                      (3)
+│       ├── 1_crearDataMart.sql
+│       └── 2_cargaETL.sql
+├── bigdata/                           (7)
+│   ├── Notebook/                      Pruebas_Spark_Libreria..ipynb
+│   ├── Resultados/                    (3 capturas)
+│   └── demostracion/                  (3 capturas)
+├── datos/
+│   └── sintetico/                     (6)
+│       ├── BD01/   (2 archivos Parquet)
+│       ├── BD02/   (2)
+│       └── BD03/   (2)
+├── declaracion/                       (2 capturas de la declaración de IA)
+├── documentacion/                     Conclusiones.docx
+├── entorno/                           (17)
+│   ├── capturas/                      (7 capturas: modelado estrella, conciliación, seguridad, etc.)
+│   └── (capturas de versiones: PC local, Power BI, SQL Server, Python, clúster Mongo)
+├── evidencias/
+│   └── logs/                          (39 logs etl_AAAAMMDD_HHMMSS.log)
+├── experimentos/
+│   └── comparacion_escenarios/        (26)
+│       ├── Edward Jara/               (6)
+│       ├── Esmeralda Laupa/           (9)
+│       ├── FRANS/                     (3)
+│       ├── GISELL FLORES/             (2)
+│       ├── Jhosep Palomino Experimentos/ (2)
+│       └── 4 imágenes sueltas (resultados, escalabilidad y conciliaciones)
+├── retroalimentacion/                 (2 capturas)
+├── Formato de replicación del proyecto.pdf
+└── README.md
